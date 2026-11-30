@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>빈티지 자동차 정비소 - 002</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="game"></div>
+  <section class="hud">
+    <div class="brand">OLD TOWN GARAGE <span>빈티지 자동차 정비소</span></div>
+    <div class="stats"><span>공간 <b>6 × 11 × 5 m</b></span><span>플레이어 <b>0.5 × 0.5 × 1.8 m</b></span></div>
+    <div class="help"><b>W A S D</b> 이동 <i>·</i> <b>마우스 드래그</b> 시점 <i>·</i> <b>Shift</b> 달리기 <i>·</i> <b>Space</b> 점프</div>
+  </section>
+  <div class="crosshair" aria-hidden="true"></div>
+  <div id="start" class="start">
+    <div class="card">
+      <div class="eyebrow">VINTAGE AUTO WORKSHOP</div>
+      <h1>빈티지 자동차 정비소</h1>
+      <p>6 × 11 × 5m 정비소 안을 둘러보세요.</p>
+      <button id="play">플레이 시작</button>
+      <small>WASD 이동 · 마우스 드래그 시점 · Shift 달리기 · Space 점프</small>
+    </div>
+  </div>
+  <div class="tip" id="tip">화면을 누른 채 드래그해 시점을 조절하세요</div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
